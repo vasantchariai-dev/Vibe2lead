@@ -1,5 +1,5 @@
 /**
- * vibe2lead.diy — Interactive functionality
+ * vibe2lead.com — Interactive functionality
  * Vanilla JavaScript, no dependencies
  */
 

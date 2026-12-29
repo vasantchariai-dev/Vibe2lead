@@ -1,11 +1,11 @@
-# vibe2lead.diy
+# vibe2lead.com
 
 A free, single-page website helping British leaders learn AI by doing — not by delegating to others or waiting for training programmes.
 
 ## Overview
 
-- **Domain:** vibe2lead.diy
-- **Bluesky:** @vibe2lead.diy
+- **Domain:** vibe2lead.com
+- **Bluesky:** @vibe2lead.bsky.social
 
 ## Design philosophy
 
